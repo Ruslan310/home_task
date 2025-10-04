@@ -1,23 +1,19 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
 # dependencies
-/node_modules
-/.pnp
-.pnp.js
+node_modules
+.idea
+.build
 
-# testing
-/coverage
+# opennext
+.open-next
 
-# production
-/build
+# local env files
+.env*.local
 
-# misc
-.DS_Store
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
+build/
+dist/
+node_modules/
+.secret-*
+**.sample
 
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+.idea/
+*.iml
